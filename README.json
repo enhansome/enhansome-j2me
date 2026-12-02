@@ -117,10 +117,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T16:27:02Z",
-            "open_issues": 176,
+            "open_issues": 175,
             "owner": "nikita36078",
             "repo": "J2ME-Loader",
-            "stars": 2775,
+            "stars": 2776,
             "topics": [
               "android",
               "emulator",
@@ -171,11 +171,11 @@
             "id": 406865548,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-11-30T06:29:52Z",
-            "open_issues": 53,
+            "last_commit": "2026-12-02T10:49:43Z",
+            "open_issues": 54,
             "owner": "shinovon",
             "repo": "KEmulator",
-            "stars": 518,
+            "stars": 519,
             "topics": [
               "j2me"
             ]
@@ -194,11 +194,11 @@
             "id": 65408453,
             "language": "Java",
             "license": "MPL-2.0",
-            "last_commit": "2026-12-01T05:38:27Z",
+            "last_commit": "2026-12-02T07:04:19Z",
             "open_issues": 41,
             "owner": "SquirrelJME",
             "repo": "SquirrelJME",
-            "stars": 336,
+            "stars": 337,
             "topics": [
               "c",
               "compiler",
@@ -258,11 +258,11 @@
             "id": 855820693,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T14:24:02Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-02T22:54:36Z",
+            "open_issues": 15,
             "owner": "TASEmulators",
             "repo": "freej2me-plus",
-            "stars": 235,
+            "stars": 236,
             "topics": []
           },
           "first_seen": "2026-08-28T13:29:00.927Z"
@@ -678,7 +678,7 @@
                 "open_issues": 60,
                 "owner": "Col-E",
                 "repo": "Recaf",
-                "stars": 7498,
+                "stars": 7499,
                 "topics": [
                   "agent",
                   "asm",
@@ -736,10 +736,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T00:22:39Z",
-                "open_issues": 110,
+                "open_issues": 111,
                 "owner": "Vineflower",
                 "repo": "vineflower",
-                "stars": 2500,
+                "stars": 2501,
                 "topics": [
                   "decompiler",
                   "fernflower",
@@ -761,7 +761,7 @@
                 "id": 1230008997,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-21T14:45:56Z",
+                "last_commit": "2026-12-01T23:06:22Z",
                 "open_issues": 0,
                 "owner": "hourianto",
                 "repo": "sporeflower",
@@ -787,7 +787,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:15:14.002Z",
+    "last_updated": "2026-12-02T23:30:21.610Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list about everything related to J2ME. Documentation, academic papers, tutorials, communities, IDEs, SDKs, emulators, apps, video games.",
